@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.fromLatteSelection.resources
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.Resources.resources
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\bin\Debug\latteSelection.exe.config
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\bin\Debug\latteSelection.exe
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\bin\Debug\latteSelection.pdb
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\bin\Debug\latteSelection.xml
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.exe
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.xml
+C:\Users\19083\Source\Repos\latteSelection\latteSelection\obj\Debug\latteSelection.pdb

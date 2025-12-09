@@ -1,0 +1,5 @@
+C:\Users\19083\Source\Repos\sample_ch5DeckingType\sample_ch5DeckingType\obj\Debug\sample_ch5DeckingType.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\sample_ch5DeckingType\sample_ch5DeckingType\obj\Debug\sample_ch5DeckingType.frmDeckingCostCalc.resources
+C:\Users\19083\Source\Repos\sample_ch5DeckingType\sample_ch5DeckingType\obj\Debug\sample_ch5DeckingType.Resources.resources
+C:\Users\19083\Source\Repos\sample_ch5DeckingType\sample_ch5DeckingType\obj\Debug\sample_ch5DeckingType.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\sample_ch5DeckingType\sample_ch5DeckingType\obj\Debug\sample_ch5DeckingType.vbproj.CoreCompileInputs.cache

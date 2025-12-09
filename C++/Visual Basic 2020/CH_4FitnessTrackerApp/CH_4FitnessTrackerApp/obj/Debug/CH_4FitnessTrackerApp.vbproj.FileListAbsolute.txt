@@ -1,0 +1,24 @@
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.exe.config
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.exe
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.pdb
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.xml
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.Resources.resources
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.exe
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.xml
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.pdb
+C:\Users\19083\Source\Repos\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.frmFitnessTrackerApp.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.exe.config
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.exe
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.pdb
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\bin\Debug\CH_4FitnessTrackerApp.xml
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.frmFitnessTrackerApp.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.Resources.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.exe
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.xml
+C:\Users\19083\Source\Repos\Visual Basic 2020\CH_4FitnessTrackerApp\CH_4FitnessTrackerApp\obj\Debug\CH_4FitnessTrackerApp.pdb

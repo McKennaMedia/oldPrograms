@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\bin\Debug\ch2_VRFroward.exe.config
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\bin\Debug\ch2_VRFroward.exe
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\bin\Debug\ch2_VRFroward.pdb
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\bin\Debug\ch2_VRFroward.xml
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.frmVRForward.resources
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.Resources.resources
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.exe
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.xml
+C:\Users\19083\Source\Repos\ch2_VRFroward\ch2_VRFroward\obj\Debug\ch2_VRFroward.pdb

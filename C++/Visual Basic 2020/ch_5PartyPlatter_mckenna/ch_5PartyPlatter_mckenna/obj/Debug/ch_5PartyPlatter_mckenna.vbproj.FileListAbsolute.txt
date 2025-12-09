@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.frmPartyPlatter.resources
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.Resources.resources
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\bin\Debug\ch_5PartyPlatter_mckenna.exe.config
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\bin\Debug\ch_5PartyPlatter_mckenna.exe
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\bin\Debug\ch_5PartyPlatter_mckenna.pdb
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\bin\Debug\ch_5PartyPlatter_mckenna.xml
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.exe
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.xml
+C:\Users\19083\Source\Repos\ch_5PartyPlatter_mckenna\ch_5PartyPlatter_mckenna\obj\Debug\ch_5PartyPlatter_mckenna.pdb

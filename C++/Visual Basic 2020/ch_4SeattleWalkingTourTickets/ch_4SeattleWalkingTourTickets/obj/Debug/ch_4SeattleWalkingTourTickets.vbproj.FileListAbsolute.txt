@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\bin\Debug\ch_4SeattleWalkingTourTickets.exe.config
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\bin\Debug\ch_4SeattleWalkingTourTickets.exe
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\bin\Debug\ch_4SeattleWalkingTourTickets.pdb
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\bin\Debug\ch_4SeattleWalkingTourTickets.xml
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.Resources.resources
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.exe
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.xml
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.pdb
+C:\Users\19083\Source\Repos\ch_4SeattleWalkingTourTickets\ch_4SeattleWalkingTourTickets\obj\Debug\ch_4SeattleWalkingTourTickets.frmSeattleWalkingTour.resources

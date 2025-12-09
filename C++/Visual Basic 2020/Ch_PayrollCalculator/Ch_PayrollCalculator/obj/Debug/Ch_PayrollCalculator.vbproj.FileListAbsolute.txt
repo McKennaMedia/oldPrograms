@@ -1,0 +1,24 @@
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.exe.config
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.exe
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.pdb
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.xml
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.frmPayrollCalculator.resources
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.Resources.resources
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.exe
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.xml
+C:\Users\19083\Source\Repos\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.pdb
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.exe.config
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.exe
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.pdb
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\bin\Debug\Ch_PayrollCalculator.xml
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.frmPayrollCalculator.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.Resources.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.exe
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.xml
+C:\Users\19083\Source\Repos\Visual Basic 2020\Ch_PayrollCalculator\Ch_PayrollCalculator\obj\Debug\Ch_PayrollCalculator.pdb

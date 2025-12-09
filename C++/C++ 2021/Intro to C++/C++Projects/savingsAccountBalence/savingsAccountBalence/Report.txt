@@ -1,0 +1,9 @@
+Here is your account information!
+Ending balance: $1112.58
+Total Deposit Amount: $200.00
+Total Withdrawl Amount: $100.00
+Earned interest: $12.58
+
+_________________________________________________________
+
+End of your account information! Have a good day!

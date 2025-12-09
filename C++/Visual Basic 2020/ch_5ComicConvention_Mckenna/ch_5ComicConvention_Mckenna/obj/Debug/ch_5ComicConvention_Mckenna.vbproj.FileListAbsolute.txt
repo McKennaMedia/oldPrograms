@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.frmComicConvention.resources
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.Resources.resources
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\bin\Debug\ch_5ComicConvention_Mckenna.exe.config
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\bin\Debug\ch_5ComicConvention_Mckenna.exe
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\bin\Debug\ch_5ComicConvention_Mckenna.pdb
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\bin\Debug\ch_5ComicConvention_Mckenna.xml
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.exe
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.xml
+C:\Users\19083\Source\Repos\ch_5ComicConvention_Mckenna\ch_5ComicConvention_Mckenna\obj\Debug\ch_5ComicConvention_Mckenna.pdb

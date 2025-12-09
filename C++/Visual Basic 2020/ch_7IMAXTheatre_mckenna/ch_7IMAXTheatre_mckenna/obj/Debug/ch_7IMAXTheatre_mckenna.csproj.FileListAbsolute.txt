@@ -1,0 +1,16 @@
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\bin\Debug\ch_7IMAXTheatre_mckenna.dll
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\bin\Debug\ch_7IMAXTheatre_mckenna.pdb
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.UserControl1.resources
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.dll
+C:\Users\19083\Source\Repos\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.pdb
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\bin\Debug\ch_7IMAXTheatre_mckenna.dll
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\bin\Debug\ch_7IMAXTheatre_mckenna.pdb
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.UserControl1.resources
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.csproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.dll
+C:\Users\19083\Source\Repos\Visual Basic 2020\ch_7IMAXTheatre_mckenna\ch_7IMAXTheatre_mckenna\obj\Debug\ch_7IMAXTheatre_mckenna.pdb

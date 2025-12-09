@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30717.126
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "chapter_7IMAXTheatre_mckenna", "chapter_7IMAXTheatre_mckenna\chapter_7IMAXTheatre_mckenna.vbproj", "{04E29A99-5FA6-45B0-96DC-B2DD1F7BDFEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04E29A99-5FA6-45B0-96DC-B2DD1F7BDFEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04E29A99-5FA6-45B0-96DC-B2DD1F7BDFEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04E29A99-5FA6-45B0-96DC-B2DD1F7BDFEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04E29A99-5FA6-45B0-96DC-B2DD1F7BDFEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {404B04A7-BA08-4C28-A344-99A88CA742DD}
+	EndGlobalSection
+EndGlobal

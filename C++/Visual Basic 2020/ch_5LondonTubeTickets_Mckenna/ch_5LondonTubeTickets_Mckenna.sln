@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30611.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ch_5LondonTubeTickets_Mckenna", "ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna.vbproj", "{3634FD59-4784-48C4-B660-81FBBBA3000B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3634FD59-4784-48C4-B660-81FBBBA3000B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3634FD59-4784-48C4-B660-81FBBBA3000B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3634FD59-4784-48C4-B660-81FBBBA3000B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3634FD59-4784-48C4-B660-81FBBBA3000B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF93368B-4045-47ED-A840-78CFB208E497}
+	EndGlobalSection
+EndGlobal

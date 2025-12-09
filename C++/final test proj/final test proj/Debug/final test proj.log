@@ -1,0 +1,3 @@
+﻿  final test proj.cpp
+C:\Users\19083\Source\Repos\final test proj\final test proj\final test proj.cpp(298,32): warning C4244: '=': conversion from 'std::streamoff' to 'long', possible loss of data
+  final test proj.vcxproj -> C:\Users\19083\Source\Repos\final test proj\Debug\final test proj.exe

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30611.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "CH_4FitnessTrackerApp", "CH_4FitnessTrackerApp\CH_4FitnessTrackerApp.vbproj", "{5AA3DB8A-2163-4314-9EB4-7FCD92A884DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AA3DB8A-2163-4314-9EB4-7FCD92A884DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AA3DB8A-2163-4314-9EB4-7FCD92A884DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AA3DB8A-2163-4314-9EB4-7FCD92A884DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AA3DB8A-2163-4314-9EB4-7FCD92A884DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2B1F34B-D19A-4E41-AA55-E36D15BB6E1F}
+	EndGlobalSection
+EndGlobal

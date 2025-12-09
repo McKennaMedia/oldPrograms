@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\bin\Debug\ch_5LondonTubeTickets_Mckenna.exe.config
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\bin\Debug\ch_5LondonTubeTickets_Mckenna.exe
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\bin\Debug\ch_5LondonTubeTickets_Mckenna.pdb
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\bin\Debug\ch_5LondonTubeTickets_Mckenna.xml
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.frmLondonTubeTickets.resources
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.Resources.resources
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.exe
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.xml
+C:\Users\19083\Source\Repos\ch_5LondonTubeTickets_Mckenna\ch_5LondonTubeTickets_Mckenna\obj\Debug\ch_5LondonTubeTickets_Mckenna.pdb

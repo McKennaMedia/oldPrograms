@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\bin\Debug\ch_4IceSkatingRink.exe.config
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\bin\Debug\ch_4IceSkatingRink.exe
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\bin\Debug\ch_4IceSkatingRink.pdb
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\bin\Debug\ch_4IceSkatingRink.xml
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.frmIceSkatingRink.resources
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.Resources.resources
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.exe
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.xml
+C:\Users\19083\Source\Repos\ch_4IceSkatingRink\ch_4IceSkatingRink\obj\Debug\ch_4IceSkatingRink.pdb

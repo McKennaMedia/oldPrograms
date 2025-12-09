@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.frmOrlandoAirBnb.resources
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.Resources.resources
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\bin\Debug\ch_4AirBnbReservation.exe.config
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\bin\Debug\ch_4AirBnbReservation.exe
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\bin\Debug\ch_4AirBnbReservation.pdb
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\bin\Debug\ch_4AirBnbReservation.xml
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.exe
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.xml
+C:\Users\19083\Source\Repos\ch_4AirBnbReservation\ch_4AirBnbReservation\obj\Debug\ch_4AirBnbReservation.pdb

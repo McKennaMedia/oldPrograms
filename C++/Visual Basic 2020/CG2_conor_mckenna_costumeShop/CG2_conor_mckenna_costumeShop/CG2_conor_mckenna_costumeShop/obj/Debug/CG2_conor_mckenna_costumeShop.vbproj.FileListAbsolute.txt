@@ -1,0 +1,12 @@
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\bin\Debug\CG2_conor_mckenna_costumeShop.exe.config
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\bin\Debug\CG2_conor_mckenna_costumeShop.exe
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\bin\Debug\CG2_conor_mckenna_costumeShop.pdb
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\bin\Debug\CG2_conor_mckenna_costumeShop.xml
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.vbprojAssemblyReference.cache
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.frmCostumeShop.resources
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.Resources.resources
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.vbproj.GenerateResource.cache
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.vbproj.CoreCompileInputs.cache
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.exe
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.xml
+C:\Users\19083\Source\Repos\CG2_conor_mckenna_costumeShop\CG2_conor_mckenna_costumeShop\obj\Debug\CG2_conor_mckenna_costumeShop.pdb
